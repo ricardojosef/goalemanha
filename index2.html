@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GO Alemanha | Assessoria especializada em vistos para Alemanha</title>
+<meta name="description" content="Conquiste seu visto alemão com segurança, estratégia e acompanhamento profissional em todas as etapas do processo.">
+<meta name="theme-color" content="#121212">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..900;1,14..32,300..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-bg-desktop.webp" media="(min-width: 769px)">
+<link rel="preload" as="image" href="assets/img/hero-bg-mobile.webp" media="(max-width: 768px)">
+<style>
+/* =========================================================
+   TOKENS
+   ========================================================= */
+:root{
+  --black:#121212; --black-2:#181818; --card-dark:#1e1e1e; --line-dark:rgba(255,255,255,.09);
+  --white:#fff; --paper:#f6f4ef; --line:#e7e3da;
+  --ink:#1b1b1b; --text:#4a4a4a; --muted:#7a7a7a;
+  --red:#c8161d; --red-dark:#9e1016;
+  --gold:#d4a62a; --gold-deep:#8a6a12; --gold-soft:rgba(212,166,42,.45);
+  --de-black:#000; --de-red:#dd0000; --de-gold:#ffce00;
+  --serif:"Times New Roman", Times, serif;
+  --container:1180px;
+  --section:clamp(80px,9vw,128px);
+  --radius:20px;
+  --shadow-sm:0 2px 8px rgba(17,17,17,.06);
+  --shadow:0 12px 32px rgba(17,17,17,.10);
+  --shadow-lg:0 24px 60px rgba(17,17,17,.18);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.6;color:var(--text);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,p,ul,blockquote,figure{margin:0}
+ul{padding:0;list-style:none}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.container{width:100%;max-width:var(--container);margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.icon{width:20px;height:20px;flex:none}
+
+/* ---------- Tipografia ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:14px}
+.eyebrow::before{content:"";width:22px;height:2px;background:linear-gradient(90deg,var(--de-black) 0 33%,var(--de-red) 33% 66%,var(--de-gold) 66%)}
+.on-dark .eyebrow{color:var(--gold)}
+.title{font-size:clamp(30px,3.6vw,46px);line-height:1.1;font-weight:700;letter-spacing:-.035em;color:var(--ink);text-wrap:balance}
+.title em,.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.on-dark .title{color:#fff}
+.lead{font-size:18px;line-height:1.6;color:var(--text);text-wrap:pretty}
+.on-dark .lead{color:#b9b9b9}
+.section-head{max-width:720px;margin:0 auto 56px;text-align:center}
+.section-head .lead{margin-top:16px}
+.section-head .eyebrow{justify-content:center}
+
+/* ---------- Botões ---------- */
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:56px;padding:0 30px;border-radius:10px;border:0;cursor:pointer;
+  background:linear-gradient(90deg,var(--red-dark),var(--red));color:#fff;
+  font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
+  box-shadow:0 10px 24px rgba(200,22,29,.28)}
+.btn-flag{position:absolute;inset:-2px;z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,var(--de-black) 0 33.34%,var(--de-red) 33.34% 66.67%,var(--de-gold) 66.67% 100%);
+  transform:scaleX(0);transform-origin:left center}
+.btn-label{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.no-gsap .btn-flag{transition:transform .35s ease}
+.no-gsap .btn:hover .btn-flag{transform:scaleX(1)}
+.btn .icon{width:18px;height:18px}
+.btn-ghost{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 26px;border-radius:10px;
+  border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:600;font-size:15px;transition:background .25s,border-color .25s}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-sm{min-height:44px;padding:0 20px;font-size:12px;box-shadow:none}
+.sm-only{display:none}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+.topbar{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:18px 0}
+.topbar .container{display:flex;align-items:center;gap:32px}
+.topbar-logo img,.footer-top img{filter:drop-shadow(0 0 1px rgba(255,255,255,.55)) drop-shadow(0 0 6px rgba(255,255,255,.18))}
+.topbar-logo img{width:118px;height:auto}
+.topbar nav{margin-left:auto}
+.topbar nav ul{display:flex;gap:28px}
+.topbar nav a{font-size:14px;font-weight:500;color:rgba(255,255,255,.82);transition:color .2s;position:relative}
+.topbar nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .25s;transform-origin:left}
+.topbar nav a:hover{color:#fff}
+.topbar nav a:hover::after{transform:scaleX(1)}
+.topbar.scrolled{background:rgba(18,18,18,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line-dark);padding:10px 0}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.hero{position:relative;min-height:clamp(660px,94vh,860px);display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--black)}
+.hero-bg{position:absolute;inset:0;background:url("assets/img/hero-bg-desktop.webp") center/cover no-repeat;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(90deg,rgba(14,14,14,.88) 0%,rgba(14,14,14,.62) 38%,rgba(14,14,14,0) 64%),
+             linear-gradient(180deg,rgba(14,14,14,.45) 0%,rgba(14,14,14,0) 22%,rgba(14,14,14,0) 70%,rgba(14,14,14,.7) 100%)}
+.hero-inner{position:relative;z-index:2;width:100%;padding-top:110px;padding-bottom:150px}
+.hero-content{max-width:700px}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:100px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);font-size:13px;font-weight:500;color:#eee;margin-bottom:26px}
+.flag-dot{display:inline-block;width:16px;height:16px;border-radius:50%;flex:none;background:linear-gradient(180deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%);box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.04;font-weight:700;letter-spacing:-.04em;color:#fff;text-wrap:balance}
+.hero h1 .hl{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;
+  background:linear-gradient(90deg,#ff3b2f,#ff7a1a 55%,var(--de-gold));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.hero-sub{margin-top:22px;font-size:19px;line-height:1.55;color:#d2d2d2;max-width:520px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);max-width:600px}
+.hero-trust li{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:#e6e6e6}
+.hero-trust .icon{color:var(--gold)}
+
+/* ---------- Números ---------- */
+.stats-wrap{position:relative;z-index:3;margin-top:-88px}
+.stats{display:grid;grid-template-columns:1.7fr repeat(3,1fr);align-items:center;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-lg);
+  background:
+    url("assets/img/bg-bandeira-amarela.webp") center/cover no-repeat,
+    radial-gradient(120% 120% at 90% 120%,rgba(200,140,0,.45),transparent 60%),
+    radial-gradient(80% 90% at 10% -10%,rgba(255,232,90,.65),transparent 60%),
+    linear-gradient(100deg,#f7cd1c,#f0bf24 55%,#f3c726)}
+.stats-text{padding:36px 40px}
+.stats-text h2{font-size:21px;line-height:1.3;font-weight:600;letter-spacing:-.02em;color:#1d1a10}
+.stats-text h2 b{font-weight:800}
+.stats-text p{margin-top:10px;font-size:15px;line-height:1.55;color:#4a3f1c}
+.stats-text p b{color:#1d1a10}
+.stat{padding:36px 16px;text-align:center;border-left:1px solid rgba(60,40,0,.16)}
+.stat strong{display:block;font-size:clamp(40px,4vw,56px);line-height:1;font-weight:700;letter-spacing:-.04em;color:#1d1a10}
+.stat span{display:block;margin-top:10px;font-size:14px;line-height:1.4;font-weight:500;color:#4a3f1c}
+
+/* =========================================================
+   DIFERENCIAL
+   ========================================================= */
+.diferencial{padding:var(--section) 0}
+.dif-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(40px,6vw,88px);align-items:center}
+.dif-visual{position:relative;padding:28px 0 28px 40px}
+.polaroid{position:absolute;width:44%;padding:8px 8px 30px;background:#fff;border-radius:6px;box-shadow:var(--shadow)}
+.polaroid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px}
+.polaroid.p1{left:0;top:0;transform:rotate(-7deg)}
+.polaroid.p2{left:4%;bottom:6%;transform:rotate(5deg);width:38%}
+.dif-photo{position:relative;z-index:2;margin-left:18%;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#e6e6e6;box-shadow:var(--shadow-lg)}
+.dif-photo::before{content:"";position:absolute;z-index:2;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}
+.dif-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.float-badge{position:absolute;z-index:3;right:-18px;bottom:52px;display:flex;align-items:center;gap:12px;padding:14px 18px;background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);max-width:250px}
+.float-badge .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#e8f6ea;color:#2e9b43;flex:none}
+.float-badge strong{display:block;font-size:15px;color:var(--ink);line-height:1.2}
+.float-badge span{display:block;margin-top:3px;font-size:13px;color:var(--muted);line-height:1.35}
+.dif-content .lead{margin-top:18px}
+.dif-content .lead b{color:var(--ink);font-weight:600}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:32px 0 36px}
+.checks li{display:flex;gap:12px;font-size:15px;line-height:1.5;color:#3c3c3c}
+.checks li.wide{grid-column:1/-1}
+.check-ic{width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center;background:#e8f6ea;color:#2e9b43;margin-top:-1px}
+.check-ic .icon{width:14px;height:14px}
+
+/* =========================================================
+   TIPOS DE VISTO
+   ========================================================= */
+.vistos-sec{padding:var(--section) 0;background:var(--paper)}
+.vistos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-items:start;max-width:1160px;margin:0 auto}
+.vistos-col{display:grid}
+.visto{position:relative;--ix:4.1%;--it:2.9%;--ib:3.4%}
+.visto.sm{--it:6.1%;--ib:6.8%}
+.visto.md{--it:5.2%;--ib:5.8%}
+.visto>img{width:100%;height:auto}
+.visto::after{content:"";position:absolute;top:var(--it);bottom:var(--ib);left:var(--ix);right:var(--ix);border-radius:16px;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(0,0,0,.35) 75%,rgba(0,0,0,.72) 100%);pointer-events:none}
+.visto-badge{position:absolute;z-index:2;top:calc(var(--it) + 12px);right:calc(var(--ix) + 12px);height:30px;padding:0 12px 0 8px;border-radius:30px;background:#fff;display:flex;align-items:center;gap:6px;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.visto-badge img{height:15px;width:auto;filter:brightness(0)}
+.visto-badge .icon{width:18px;height:18px;color:#2fa84f}
+.visto-cap{position:absolute;z-index:2;left:calc(var(--ix) + 22px);right:calc(var(--ix) + 22px);bottom:calc(var(--ib) + 20px);display:flex;align-items:center;gap:10px;color:#fff}
+.visto-cap h3{font-size:22px;font-weight:600;letter-spacing:-.03em;line-height:1.15}
+.vistos-foot{max-width:760px;margin:48px auto 0;text-align:center}
+.vistos-foot p{font-size:17px;color:var(--text);margin-bottom:28px}
+
+/* =========================================================
+   FACILIDADES + BÔNUS (escuro)
+   ========================================================= */
+.on-dark{background:var(--black);color:#cfcfcf}
+.facilidades{padding:var(--section) 0}
+.fac-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fac{position:relative;padding:30px 28px 32px;border-radius:18px;background:linear-gradient(180deg,#1e1e1e,#191919);border:1px solid var(--line-dark);overflow:hidden;transition:border-color .3s}
+.fac:hover{border-color:var(--gold-soft)}
+.fac-num{position:absolute;right:18px;top:8px;font-family:var(--serif);font-style:italic;font-size:78px;line-height:1;color:rgba(255,255,255,.06);pointer-events:none}
+.fac-icon{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;margin-bottom:22px;
+  background:linear-gradient(135deg,#e2b93a,#a77f12);color:#1a1405;box-shadow:0 8px 18px rgba(212,166,42,.2)}
+.fac-icon svg{width:26px;height:26px}
+.fac p{font-size:15.5px;line-height:1.6;color:#bdbdbd}
+.fac p b{color:#fff;font-weight:600}
+
+.bonus-head{margin-top:96px}
+.bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bonus{position:relative;border-radius:22px;overflow:hidden;background:#1c1c1c;border:1px solid var(--line-dark);display:grid;grid-template-columns:44% 1fr}
+.bonus-media{position:relative;min-height:220px}
+.bonus-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bonus-body{position:relative;padding:32px 30px;display:flex;flex-direction:column;justify-content:center}
+.bonus-body::before{content:"";position:absolute;inset:0;opacity:.9;z-index:0}
+.bonus.red .bonus-body::before{background:radial-gradient(120% 120% at 100% 0%,rgba(200,22,29,.35),transparent 60%)}
+.bonus.gold .bonus-body::before{background:radial-gradient(120% 120% at 100% 0%,rgba(212,166,42,.3),transparent 60%)}
+.bonus-body>*{position:relative;z-index:1}
+.bonus-tag{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:6px 10px;border-radius:6px;margin-bottom:14px}
+.bonus.red .bonus-tag{background:rgba(221,0,0,.18);color:#ff7b73}
+.bonus.gold .bonus-tag{background:rgba(255,206,0,.15);color:var(--de-gold)}
+.bonus h3{font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.03em;color:#fff}
+.bonus p{margin-top:10px;font-size:15px;line-height:1.55;color:#b5b5b5}
+
+/* =========================================================
+   COMPARAÇÃO
+   ========================================================= */
+.compare-sec{position:relative;padding:var(--section) 0;background:#191919 url("assets/img/bg-sozinho.webp") center/cover no-repeat}
+.compare{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:980px;margin:0 auto}
+.vs{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:#121212;border:1px solid rgba(255,255,255,.18);font-family:var(--serif);font-style:italic;font-size:22px;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.cmp{position:relative;border-radius:22px;padding:44px 40px 40px}
+.cmp.bad{background:linear-gradient(180deg,rgba(60,14,14,.92),rgba(36,12,12,.92));border:1px solid rgba(221,0,0,.28)}
+.cmp.good{background:linear-gradient(180deg,rgba(34,32,26,.95),rgba(24,24,24,.95));border:1px solid rgba(212,166,42,.6);box-shadow:0 0 0 1px rgba(212,166,42,.15),0 24px 60px rgba(212,166,42,.12)}
+.cmp-ribbon{position:absolute;top:-13px;left:40px;padding:5px 12px;border-radius:6px;background:var(--gold);color:#1a1405;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.cmp h3{font-size:30px;line-height:1.1;font-weight:300;letter-spacing:-.03em;color:#f0f0f0;min-height:66px}
+.cmp h3 strong{display:block;font-weight:800;font-style:italic;letter-spacing:-.04em}
+.cmp ul{margin-top:28px;display:grid;gap:18px}
+.cmp li{display:flex;align-items:flex-start;gap:12px;font-size:16px;line-height:1.45;color:#e2e2e2}
+.cmp .ic{width:24px;height:24px;border-radius:50%;flex:none;display:grid;place-items:center}
+.cmp.bad .ic{background:rgba(221,0,0,.18);color:#ff6b62}
+.cmp.good .ic{background:rgba(63,178,74,.18);color:#5fd06c}
+.cmp .ic .icon{width:13px;height:13px}
+.compare-cta{text-align:center;margin-top:48px}
+
+/* =========================================================
+   DEPOIMENTOS
+   ========================================================= */
+.depoimentos{padding:var(--section) 0}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--muted)}
+.stars{display:inline-flex;gap:2px;color:#f5b301}
+.stars .icon{width:16px;height:16px}
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.depo-col{display:flex;flex-direction:column;gap:22px}
+.depo-col>.depo:last-child{flex:1}
+.depo{border-radius:18px;padding:26px 26px 24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.depo-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;flex:none;font-size:16px}
+.avatar .icon{width:22px;height:22px}
+.depo-name{font-weight:700;color:var(--ink);font-size:15px;line-height:1.2}
+.depo-src{font-size:12.5px;color:var(--muted)}
+.depo p{font-size:15px;line-height:1.65;color:#3d3d3d}
+.depo p+p{margin-top:10px}
+.depo .stars{margin-bottom:10px}
+.msg+.msg{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.wa-ic{background:#25d366}
+
+/* =========================================================
+   PLANOS
+   ========================================================= */
+.planos{position:relative;padding:var(--section) 0;background:#151515 url("assets/img/bg-planos.webp") center/cover no-repeat;color:#ddd}
+.planos-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:1040px;margin:0 auto;align-items:stretch}
+.plano{position:relative;display:flex;flex-direction:column;border-radius:24px;padding:22px 32px 34px;background:rgba(20,20,20,.72);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.plano.destaque{background:linear-gradient(180deg,rgba(40,34,20,.92),rgba(22,22,22,.92));border:1px solid rgba(212,166,42,.75);box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 4px rgba(212,166,42,.08)}
+.plano-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:6px 14px;border-radius:100px;background:linear-gradient(90deg,#e2b93a,#c79a1c);color:#1a1405;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 6px 16px rgba(212,166,42,.35)}
+.plano-img{border-radius:14px;overflow:hidden;aspect-ratio:3.4/1;border:1px solid rgba(255,255,255,.2)}
+.plano-img img{width:100%;height:100%;object-fit:cover}
+.goa-mini{display:inline-flex;align-items:center;gap:4px;margin-top:24px;font-weight:900;font-style:italic;font-size:16px;letter-spacing:-.06em;color:var(--de-gold);line-height:1}
+.goa-mini i{display:block;width:10px;height:4px;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor}
+.plano h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:48px;line-height:1;letter-spacing:-.02em;color:#f2f2f2;margin-top:4px}
+.plano-note{margin-top:14px;font-size:14px;line-height:1.55;color:#a9a9a9}
+.plano-note b{color:#d8d8d8;font-weight:600}
+.plano ul{margin:22px 0 28px;border-top:1px solid rgba(255,255,255,.1)}
+.plano li{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;line-height:1.5;color:#e6e6e6}
+.plano li .icon{width:18px;height:18px;color:var(--de-gold);margin-top:2px}
+.plano .btn{margin-top:auto;width:100%}
+.plano:not(.destaque) .btn{background:transparent;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+
+/* =========================================================
+   SOBRE
+   ========================================================= */
+.sobre{padding:var(--section) 0}
+.sobre-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(40px,6vw,88px);align-items:center}
+.sobre-visual{position:relative}
+.sobre-visual img{width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%);
+          mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%)}
+.signature{position:absolute;left:6%;bottom:4%;background:#fff;border-radius:14px;padding:14px 20px;box-shadow:var(--shadow-lg);border-left:4px solid var(--gold)}
+.signature strong{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:28px;line-height:1;color:var(--ink)}
+.signature span{font-size:13px;color:var(--muted)}
+.quote{margin:26px 0 22px;padding-left:22px;border-left:3px solid var(--gold);font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,28px);line-height:1.3;color:var(--ink)}
+.sobre-text p{font-size:16.5px;line-height:1.7;color:#4a4a4a}
+.sobre-text p+p{margin-top:14px}
+.sobre-text b{color:var(--ink)}
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+.faq{padding:var(--section) 0;background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,80px);align-items:start}
+.faq-side .lead{margin-top:16px}
+.contacts{display:grid;gap:14px;margin-top:32px}
+.contact{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.contact .c-ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;flex:none}
+.contact .c-ic svg{width:26px;height:26px}
+.contact.wa .c-ic{background:#e7f8ee;color:#1aa856}
+.contact.mail .c-ic{background:#fbf3df;color:var(--gold-deep)}
+.contact strong{display:block;font-size:16px;color:var(--ink);line-height:1.25}
+.contact span{font-size:14px;color:var(--muted)}
+.contact .arrow{margin-left:auto;color:#b3b3b3;transition:transform .25s,color .25s}
+.contact:hover .arrow{transform:translateX(4px);color:var(--ink)}
+.acc{display:grid;gap:12px}
+.acc-item{border-radius:14px;background:#fff;border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
+.acc-item.open{border-color:rgba(212,166,42,.6);box-shadow:var(--shadow-sm)}
+.acc-item button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;font-size:16.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.acc-item button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;border-radius:14px}
+.acc-sign{position:relative;width:28px;height:28px;border-radius:50%;background:#f1eee6;flex:none;transition:background .25s}
+.acc-sign::before,.acc-sign::after{content:"";position:absolute;left:8px;top:13px;width:12px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s}
+.acc-sign::after{transform:rotate(90deg)}
+.acc-item.open .acc-sign{background:var(--gold)}
+.acc-item.open .acc-sign::after{transform:rotate(0)}
+.acc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.acc-item.open .acc-panel{grid-template-rows:1fr}
+.acc-panel>div{overflow:hidden}
+.acc-panel p{padding:0 22px 22px;font-size:15.5px;line-height:1.65;color:#555}
+
+/* =========================================================
+   CTA FINAL + RODAPÉ
+   ========================================================= */
+.final{position:relative;overflow:hidden;background:#cfc9bd url("assets/img/bg-cta-final.webp") 75% center/cover no-repeat}
+.final::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(236,231,221,.92) 0%,rgba(236,231,221,.75) 35%,rgba(236,231,221,0) 60%)}
+.final-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:640px;padding-top:80px;padding-bottom:80px}
+.final h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1;font-weight:700;letter-spacing:-.035em;color:var(--ink);text-wrap:balance}
+.final h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
+.final p{margin:18px 0 32px;font-size:18px;color:#3e3e3e;max-width:470px}
+.stamps{position:relative;height:500px}
+.stamp-wrap{position:absolute;filter:drop-shadow(0 10px 18px rgba(0,0,0,.3))}
+.stamp{--r:7px;width:100%;height:100%;padding:calc(var(--r)*2.6);background:#f4f4f4;
+  -webkit-mask:radial-gradient(var(--r),#0000 97%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r));
+          mask:radial-gradient(var(--r),#0000 97%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r))}
+.stamp img{width:100%;height:100%;object-fit:cover}
+.stamp-1{left:8%;top:70px;width:250px;height:400px;transform:rotate(-4deg);z-index:2}
+.stamp-2{left:52%;top:20px;width:240px;height:340px;transform:rotate(3deg);z-index:1}
+.seal{position:absolute;left:44%;top:0;width:92px;z-index:3;transform:rotate(-10deg)}
+
+.footer{background:var(--black);color:#9a9a9a;padding:48px 0 32px;font-size:14px}
+.footer-top{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid var(--line-dark)}
+.footer-top img{width:110px;height:auto}
+.footer nav{display:flex;gap:26px;flex-wrap:wrap}
+.footer nav a:hover{color:#fff}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;font-size:13px}
+.footer-bottom a:hover{color:#fff}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 12px 28px rgba(37,211,102,.4)}
+.wa-float svg{width:30px;height:30px}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25d366;z-index:-1;animation:pulse 2.4s ease-out infinite}
+.wa-tip{position:absolute;right:72px;white-space:nowrap;background:#fff;color:var(--ink);font-size:13px;font-weight:600;padding:8px 12px;border-radius:8px;box-shadow:var(--shadow);opacity:0;transform:translateX(8px);transition:opacity .25s,transform .25s;pointer-events:none}
+.wa-float:hover .wa-tip{opacity:1;transform:none}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.7);opacity:0}}
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
+@media (max-width:1080px){
+  .depo-grid{display:block;columns:2;column-gap:22px}
+  .depo-col{display:contents}
+  .depo{break-inside:avoid;margin-bottom:22px}
+  .topbar nav{display:none}
+  .topbar .btn-sm{margin-left:auto}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats-text{grid-column:1/-1;text-align:center;border-bottom:1px solid rgba(60,40,0,.16);padding:28px 32px}
+  .stat:first-of-type{border-left:0}
+  .fac-grid{grid-template-columns:1fr 1fr}
+  .bonus-grid{grid-template-columns:1fr}
+  .float-badge{right:0}
+}
+@media (max-width:900px){
+  .dif-grid,.sobre-grid,.faq-grid,.final-grid{grid-template-columns:1fr}
+  .planos-grid{grid-template-columns:1fr;max-width:560px}
+  .dif-visual{max-width:520px;margin:0 auto;width:100%}
+  .sobre-visual{max-width:480px;margin:0 auto}
+  .sobre-text{order:-1}
+  .final-grid{text-align:center;min-height:0}
+  .final p{margin-left:auto;margin-right:auto}
+  .final::before{background:linear-gradient(180deg,rgba(236,231,221,.94) 0%,rgba(236,231,221,.8) 45%,rgba(236,231,221,.2) 100%)}
+  .stamps{max-width:480px;width:100%;margin:0 auto}
+}
+@media (max-width:768px){
+  .depo-grid{columns:1}
+  .container{padding:0 20px}
+  .section-head{margin-bottom:40px}
+  .lead{font-size:16.5px}
+  .topbar-logo img{width:96px}
+  .btn{min-height:52px;padding:0 22px;font-size:13px}
+  .btn-sm{min-height:40px;padding:0 14px;font-size:11px;letter-spacing:.06em}
+  .lg-only{display:none}.sm-only{display:inline}
+
+  .hero{min-height:0;align-items:flex-end}
+  .hero-bg{background:url("assets/img/hero-bg-mobile.webp") 50% 0/150% auto no-repeat;bottom:auto;height:min(160vw,1150px)}
+  .hero::before{bottom:auto;height:min(160vw,1150px);background:linear-gradient(180deg,rgba(18,18,18,.35) 0%,rgba(18,18,18,0) 15%,rgba(18,18,18,0) 52%,rgba(18,18,18,.82) 68%,#121212 84%)}
+  .hero-inner{padding-top:min(86vw,560px);padding-bottom:120px}
+  .hero-tag{font-size:12px;margin-bottom:18px}
+  .hero-sub{font-size:16.5px;margin-top:16px}
+  .hero-ctas{flex-direction:column;margin-top:26px}
+  .hero-ctas .btn,.hero-ctas .btn-ghost{width:100%;justify-content:center}
+  .hero-trust{margin-top:24px;padding-top:20px}
+
+  .stats-wrap{margin-top:-72px}
+  .stats-text{text-align:left;padding:24px 22px}
+  .stats-text h2{font-size:18px}
+  .stat{padding:22px 6px}
+  .stat strong{font-size:32px}
+  .stat span{font-size:12px}
+
+  .dif-visual{padding:16px 0 16px 18px}
+  .float-badge{right:6px;bottom:24px;padding:12px 14px;max-width:220px}
+  .checks{grid-template-columns:1fr;gap:12px;margin:26px 0 30px}
+  .diferencial .btn,.vistos-foot .btn,.compare-cta .btn,.final .btn{width:100%}
+
+  .vistos{grid-template-columns:1fr;max-width:420px}
+  .visto-cap h3{font-size:20px}
+
+  .fac-grid{grid-template-columns:1fr;gap:14px}
+  .fac{padding:24px 22px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+  .fac{column-gap:16px;row-gap:6px}
+  .fac-icon{margin:0;width:48px;height:48px;grid-column:1;grid-row:1}
+  .fac-num{position:static;grid-column:1;grid-row:2;font-size:26px;text-align:center;color:rgba(212,166,42,.4)}
+  .fac p{grid-column:2;grid-row:1/3}
+  .bonus-head{margin-top:72px}
+  .bonus{grid-template-columns:1fr}
+  .bonus-media{min-height:0;aspect-ratio:16/9}
+  .bonus-body{padding:24px 22px 26px}
+
+  .compare{grid-template-columns:1fr;gap:44px}
+  .vs{top:calc(50% - 0px)}
+  .cmp{padding:36px 24px 30px}
+  .cmp h3{font-size:26px;min-height:0}
+  .cmp li{font-size:15px}
+
+  .depo{padding:22px 20px}
+
+  .plano,.plano.destaque{padding:20px 20px 26px}
+  .plano h3{font-size:42px}
+  .planos-grid{gap:34px}
+
+  .signature{left:0;bottom:0}
+  .faq-grid{gap:36px}
+  .acc-item button{padding:18px;font-size:15.5px}
+  .acc-panel p{padding:0 18px 18px}
+
+  .final-grid{padding-top:64px;padding-bottom:28px;gap:24px}
+  .stamps{height:375px}
+  .stamp-1{left:2%;top:60px;width:190px;height:300px}
+  .stamp-2{left:46%;top:20px;width:180px;height:260px}
+  .seal{left:38%;width:72px}
+  .footer-top,.footer-bottom{flex-direction:column;align-items:flex-start}
+  .footer nav{gap:10px 22px}
+  .wa-float{width:54px;height:54px;right:16px;bottom:16px}
+}
+@media (max-width:400px){
+  .stat strong{font-size:27px}
+  .stamp-1{width:160px;height:260px}
+  .stamp-2{width:150px;height:220px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- Ícones reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="11" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 15v2.5"/></g></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></g></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></g></symbol>
+  <symbol id="i-verified" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l2.3 1.7 2.8-.3 1.1 2.6 2.6 1.1-.3 2.8 1.7 2.3-1.7 2.3.3 2.8-2.6 1.1-1.1 2.6-2.8-.3L12 22.5l-2.3-1.7-2.8.3-1.1-2.6-2.6-1.1.3-2.8L1.8 12l1.7-2.3-.3-2.8 2.6-1.1 1.1-2.6 2.8.3z"/><path d="m7.8 12.2 2.8 2.8 5.6-5.8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 6.5L20.5 6"/></g></symbol>
+</svg>
+
+<!-- ======================= HEADER FIXO ======================= -->
+<header class="topbar" id="topbar">
+  <div class="container">
+    <a class="topbar-logo" href="#topo" aria-label="GO Alemanha — início"><img src="assets/img/logo-goa.png" alt="GO Alemanha" width="206" height="70"></a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#diferencial">Diferencial</a></li>
+        <li><a href="#vistos">Vistos</a></li>
+        <li><a href="#planos">Planos</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">Dúvidas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-sm" href="https://wa.me/5519983535734" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span class="lg-only">Falar com especialista</span><span class="sm-only">Fale conosco</span></a>
+  </div>
+</header>
+
+<a class="wa-float" href="https://wa.me/5519983535734" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-tip">Fale conosco no WhatsApp</span>
+</a>
+
+<div id="smooth-wrapper"><div id="smooth-content">
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="topo">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <span class="hero-tag"><span class="flag-dot" aria-hidden="true"></span>Sede em Munique · Somos brasileiros como você</span>
+      <h1>Assessoria especializada em vistos para <span class="hl">Alemanha</span></h1>
+      <p class="hero-sub">Conquiste seu visto com segurança, estratégia e acompanhamento profissional em todas as etapas do processo.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#planos">Quero solicitar meu visto alemão</a>
+        <a class="btn-ghost" href="#vistos">Ver tipos de visto <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="hero-trust">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Processo seguro</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Apoio personalizado</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>Atendimento 100% humano</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NÚMEROS ======================= -->
+<section class="stats-wrap" aria-label="Números da GO Alemanha">
+  <div class="container">
+    <div class="stats">
+      <div class="stats-text">
+        <h2>Somos uma empresa com sede em Munique, mas <b>somos brasileiros</b> como você.</h2>
+        <p>Já estivemos onde você está e agora sabemos <b>exatamente</b> como te guiar em toda a sua jornada de sucesso.</p>
+      </div>
+      <div class="stat"><strong>+99%</strong><span>Taxa de aprovação de visto alemão</span></div>
+      <div class="stat"><strong>+2</strong><span>Anos de experiência profissional</span></div>
+      <div class="stat"><strong>+5</strong><span>Anos de experiência internacional</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= DIFERENCIAL ======================= -->
+<section class="diferencial" id="diferencial">
+  <div class="container dif-grid">
+    <div class="dif-visual">
+      <figure class="polaroid p1" aria-hidden="true"><img src="assets/img/viagem-3.webp" alt="" loading="lazy"></figure>
+      <figure class="polaroid p2" aria-hidden="true"><img src="assets/img/viagem-4.webp" alt="" loading="lazy"></figure>
+      <div class="dif-photo"><img src="assets/img/expert-diferencial.webp" alt="Laís, especialista da GO Alemanha, segurando o passaporte" width="760" height="1140" loading="lazy"></div>
+      <div class="float-badge">
+        <span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+        <div><strong>Direto com a especialista</strong><span>Atendimento individual do início ao fim</span></div>
+      </div>
+    </div>
+    <div class="dif-content">
+      <span class="eyebrow">Nosso diferencial</span>
+      <h2 class="title">Esqueça o modelo de <em>agências</em></h2>
+      <p class="lead">Com o GO Alemanha você não contrata apenas uma assessoria comum, você contrata <b>tempo, segurança e um processo humanizado</b> feito por quem entende do assunto.</p>
+      <ul class="checks">
+        <li class="wide"><span class="check-ic"><svg class="icon"><use href="#i-check"/></svg></span>Experiência com diferentes tipos de vistos: Profissionais, Estudante, Intercâmbio estudantil e artístico, Working Holiday, Cientista convidado, Reagrupamento familiar.</li>
+        <li><span class="check-ic"><svg class="icon"><use href="#i-check"/></svg></span>Taxa de aprovação extremamente alta</li>
+        <li><span class="check-ic"><svg class="icon"><use href="#i-check"/></svg></span>Atendimento 100% humano e individual direto com especialista.</li>
+        <li><span class="check-ic"><svg class="icon"><use href="#i-check"/></svg></span>Processo estruturado para rapidez, clareza e agilidade.</li>
+        <li><span class="check-ic"><svg class="icon"><use href="#i-check"/></svg></span>Acesso a Grupo de brasileiros que já moram na Alemanha</li>
+        <li class="wide"><span class="check-ic"><svg class="icon"><use href="#i-check"/></svg></span>Curso gratuito de alemão com materiais educativos e video aulas gravadas e interativas.</li>
+      </ul>
+      <a class="btn" href="#planos">Quero solicitar meu visto alemão</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TIPOS DE VISTO ======================= -->
+<section class="vistos-sec" id="vistos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">O processo</span>
+      <h2 class="title">Como conquistar o <em>visto alemão?</em></h2>
+      <p class="lead">Na operação do Go Alemanha eu atendi vários tipos de vistos diferentes e todos com 100% de aprovação. São alguns deles:</p>
+    </div>
+    <div class="vistos">
+      <article class="visto">
+        <img src="assets/img/visto-trabalho.webp" alt="" loading="lazy" width="444" height="558">
+        <span class="visto-badge"><svg class="icon" aria-hidden="true"><use href="#i-verified"/></svg><img src="assets/img/logo-goa.png" alt="GOA"></span>
+        <div class="visto-cap"><span class="flag-dot" aria-hidden="true"></span><h3>Procura de trabalho</h3></div>
+      </article>
+      <div class="vistos-col">
+        <article class="visto sm">
+          <img src="assets/img/visto-cientista.webp" alt="" loading="lazy" width="448" height="263">
+          <span class="visto-badge"><svg class="icon" aria-hidden="true"><use href="#i-verified"/></svg><img src="assets/img/logo-goa.png" alt="GOA"></span>
+          <div class="visto-cap"><span class="flag-dot" aria-hidden="true"></span><h3>Visto para cientista</h3></div>
+        </article>
+        <article class="visto md">
+          <img src="assets/img/visto-medico.webp" alt="" loading="lazy" width="445" height="307">
+          <span class="visto-badge"><svg class="icon" aria-hidden="true"><use href="#i-verified"/></svg><img src="assets/img/logo-goa.png" alt="GOA"></span>
+          <div class="visto-cap"><span class="flag-dot" aria-hidden="true"></span><h3>Visto para médico</h3></div>
+        </article>
+      </div>
+      <article class="visto">
+        <img src="assets/img/visto-artistico.webp" alt="" loading="lazy" width="444" height="558">
+        <span class="visto-badge"><svg class="icon" aria-hidden="true"><use href="#i-verified"/></svg><img src="assets/img/logo-goa.png" alt="GOA"></span>
+        <div class="visto-cap"><span class="flag-dot" aria-hidden="true"></span><h3>Intercâmbio artístico</h3></div>
+      </article>
+    </div>
+    <div class="vistos-foot">
+      <p>Independentemente de qual seja o seu caso, a Assessoria de Visto GO ALEMANHA te dará o passo a passo necessário para alcançar o visto de forma simples e segura.</p>
+      <a class="btn" href="#planos">Quero solicitar meu visto alemão</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FACILIDADES + BÔNUS ======================= -->
+<section class="facilidades on-dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Facilidades</span>
+      <h2 class="title">Com a assessoria de visto, <em>você terá:</em></h2>
+    </div>
+    <div class="fac-grid">
+      <div class="fac"><span class="fac-num" aria-hidden="true">01</span>
+        <span class="fac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18M8 8v13M12 17h.01M15 17h.01M18 17h.01M15 14h.01M18 14h.01M12 14h.01"/></svg></span>
+        <p><b>Assessoria completa</b> e individual para solicitação de visto alemão.</p></div>
+      <div class="fac"><span class="fac-num" aria-hidden="true">02</span>
+        <span class="fac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="5" r="1.8"/><circle cx="18" cy="5" r="1.8"/><path d="M3 9.5c0-1 1-2 3-2s3 1 3 2V13H3zM15 9.5c0-1 1-2 3-2s3 1 3 2V13h-6zM2 13h20M6 13v7M18 13v7M12 13v7M10 9.5h4"/></svg></span>
+        <p>Reunião Inicial: Análise completa do caso, identificação do visto ideal, <b>orientação completa</b> desde o início e esclarecimento de dúvidas.</p></div>
+      <div class="fac"><span class="fac-num" aria-hidden="true">03</span>
+        <span class="fac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 1.5 1.5L7 4M3 12l1.5 1.5L7 11M3 19l1.5 1.5L7 18M11 6h10M11 13h10M11 20h10"/></svg></span>
+        <p><b>Checklist de documentos e acompanhamento</b>: criado para obter organização, clareza e evitar erros ou problemas consulares.</p></div>
+      <div class="fac"><span class="fac-num" aria-hidden="true">04</span>
+        <span class="fac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4M8 8h7M8 12h5M8 16h2"/><path d="M19.5 11.5a1.8 1.8 0 0 1 2.5 2.5l-6 6-3.3.8.8-3.3z"/></svg></span>
+        <p>Preenchimento de formulários oficiais feito por um <b>profissional especializado.</b></p></div>
+      <div class="fac"><span class="fac-num" aria-hidden="true">05</span>
+        <span class="fac-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></span>
+        <p><b>Suporte individual no Whatsapp</b> por 6 meses que acompanha todo processo de solicitação do visto e a chegada na Alemanha.</p></div>
+      <div class="fac"><span class="fac-num" aria-hidden="true">06</span>
+        <span class="fac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+        <p>Revisão minuciosa de <b>todo processo e atenção profissional</b> (você não passa por nenhuma etapa sozinho)</p></div>
+    </div>
+
+    <div class="section-head bonus-head">
+      <span class="eyebrow">Além da assessoria</span>
+      <h2 class="title">E mais alguns <em>bônus exclusivos:</em></h2>
+    </div>
+    <div class="bonus-grid">
+      <article class="bonus red">
+        <div class="bonus-media"><img src="assets/img/bonus-comunidade.webp" alt="Grupo de brasileiros reunidos na Alemanha" loading="lazy"></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 01</span><h3>Comunidade de Brasileiros</h3><p>Acesso a grupos especializados de brasileiros que moram na Alemanha como rede de apoio e networking.</p></div>
+      </article>
+      <article class="bonus gold">
+        <div class="bonus-media"><img src="assets/img/bonus-curso.webp" alt="Aula online de alemão em um notebook" loading="lazy"></div>
+        <div class="bonus-body"><span class="bonus-tag">Bônus 02</span><h3>Curso preparatório de Alemão</h3><p>Acesso a curso online de alemão gratuito com nível iniciante, intermediário e avançado com acesso a material didático e vídeo aulas.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= COMPARAÇÃO ======================= -->
+<section class="compare-sec on-dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Faça a escolha certa</span>
+      <h2 class="title">E se eu decidir fazer o <em>processo sozinho?</em></h2>
+    </div>
+    <div class="compare">
+      <div class="cmp bad">
+        <h3>Sozinho</h3>
+        <ul>
+          <li><span class="ic"><svg class="icon"><use href="#i-x"/></svg></span>Risco de erros em documentos</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-x"/></svg></span>Prazos perdidos por falta de experiência</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-x"/></svg></span>Longos períodos de espera por retrabalho</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-x"/></svg></span>Mais tempo gasto pesquisando</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-x"/></svg></span>Desconhecimento de regras e requisitos</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-x"/></svg></span>Risco de precisar refazer tudo</li>
+        </ul>
+      </div>
+      <span class="vs" aria-hidden="true">vs</span>
+      <div class="cmp good">
+        <span class="cmp-ribbon">Recomendado</span>
+        <h3>Com Assessoria <strong>GO Alemanha</strong></h3>
+        <ul>
+          <li><span class="ic"><svg class="icon"><use href="#i-check"/></svg></span>Documentos revisados por especialistas</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-check"/></svg></span>Precisão e cumprimento de prazos</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-check"/></svg></span>Processos mais rápidos e eficientes</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-check"/></svg></span>Economia de tempo e energia</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-check"/></svg></span>Suporte durante todo o processo</li>
+          <li><span class="ic"><svg class="icon"><use href="#i-check"/></svg></span>Conhecimento atualizado das leis</li>
+        </ul>
+      </div>
+    </div>
+    <div class="compare-cta"><a class="btn" href="#planos">Quero a assessoria GO Alemanha</a></div>
+  </div>
+</section>
+
+<!-- ======================= DEPOIMENTOS ======================= -->
+<section class="depoimentos" id="depoimentos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Depoimentos</span>
+      <h2 class="title">Histórias reais de <em>quem já foi</em></h2>
+      <div class="rating"><span class="stars" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span>Avaliações no Google e mensagens de clientes</div>
+    </div>
+
+    <div class="depo-grid">
+      <div class="depo-col">
+        <article class="depo">
+        <div class="depo-top"><span class="avatar wa-ic"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></span><div><div class="depo-name">Visto de estudante</div><div class="depo-src">Mensagem recebida no WhatsApp</div></div></div>
+        <div class="msg"><p>Eu e a Amabile<br>Gostaríamos de expressar nossa mais profunda gratidão pela sua assessoria impecável e dedicação em todo o processo do nosso visto de estudante para a Alemanha.</p><p>Sua ajuda através da Go Alemanha foi verdadeiramente essencial e fez toda a diferença.</p><p>Desde o primeiro contato, sua clareza, organização e prontidão para esclarecer todas as nossas dúvidas nos deram muita segurança.</p><p>Graças à sua orientação detalhada, chegamos ao consulado completamente preparadas, com todos os documentos necessários em mãos, evitando qualquer tipo de contratempo ou confusão.</p></div>
+        <div class="msg"><p>Sua assistência não só tornou o processo mais tranquilo, mas também nos deixou mais confiantes em cada etapa.</p><p>Somos muito gratas por todo o seu suporte, que nos aproximou ainda mais do nosso sonho de estudar na Alemanha.</p><p>Mais uma vez, muito obrigada por tudo!</p></div>
+      </article>
+      </div>
+      <div class="depo-col">
+        <article class="depo">
+        <div class="depo-top"><span class="avatar" style="background:#5b3fb5">M</span><div><div class="depo-name">Maria Laura Carvalho</div><div class="depo-src">Avaliação no Google</div></div></div>
+        <div class="stars" aria-label="5 estrelas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p>A Laís foi uma peça fundamental na minha jornada. Eu tinha muitas dúvidas sobre o processo do visto e sobre dar esse passo na minha vida, mas ela me orientou com tanta clareza e empatia que tudo fez sentido. Com seu conhecimento ela me guiou em cada etapa e me mostrou que é possível realizar meus sonhos de forma consciente e segura. Mais do que uma assessoria, foi uma experiência inspiradora que me deu coragem para viver algo novo com confiança. Sou muito grata!</p>
+      </article>
+        <article class="depo">
+        <div class="depo-top"><span class="avatar wa-ic"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></span><div><div class="depo-name">Visto alemão aprovado</div><div class="depo-src">Mensagem recebida no WhatsApp</div></div></div>
+        <div class="msg"><p>A acessória que tive da Laís Puíz foi muito importante em todo o processo de obtenção do meu visto alemão! Sempre atenciosa e disponível, me orientou desde o início de forma clara e bastante positiva! Recomendo demais! 🇩🇪</p></div>
+        <div class="msg"><p>Estou embarcando agora! Amanhã pouso em Frankfurt e pego o voo para Hannover.</p></div>
+      </article>
+      </div>
+      <div class="depo-col">
+        <article class="depo">
+        <div class="depo-top"><span class="avatar" style="background:#3a7bd5">L</span><div><div class="depo-name">Luiza Zilio</div><div class="depo-src">Avaliação no Google</div></div></div>
+        <div class="stars" aria-label="5 estrelas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p>Tive um ótimo atendimento por parte da Laís que me instruiu durante todo o processo. Eu estava perdida sobre a documentação e os passos necessários e ela me esclareceu e me ajudou a resolver tudo. Recomendo extremamente o trabalho dela e sempre indico aos meus amigos que querem ir viver na Alemanha e precisam de ajuda com o visto. Processo extremamente seguro e ela sempre respondeu a todas minhas dúvidas. Valor muito acessível. Laís é 10/10!</p>
+      </article>
+        <article class="depo">
+        <div class="depo-top"><span class="avatar" style="background:#c0563a">A</span><div><div class="depo-name">Ana Gabriela</div><div class="depo-src">Avaliação no Google</div></div></div>
+        <div class="stars" aria-label="5 estrelas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p>Adorei todo o contato com a Laís. Me senti segura do início ao fim. Ela facilita tudo, organiza cada etapa e explica de um jeito que não deixa nenhuma dúvida. Amei também receber todos os materiais extras que ela disponibiliza 🫶</p>
+      </article>
+        <article class="depo">
+        <div class="depo-top"><span class="avatar" style="background:#2f7d6d">M</span><div><div class="depo-name">Marina Bianchini</div><div class="depo-src">Avaliação no Google</div></div></div>
+        <div class="stars" aria-label="5 estrelas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p>A Laís me deu todo suporte necessário, me ajudou, tirou minhas dúvidas. Recomendo</p>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PLANOS ======================= -->
+<section class="planos on-dark" id="planos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Planos</span>
+      <h2 class="title">Comece <em>agora</em></h2>
+      <p class="lead">Escolha o nível de acompanhamento ideal para o seu momento</p>
+    </div>
+    <div class="planos-grid">
+      <article class="plano">
+        <div class="plano-img"><img src="assets/img/plano-essencial.webp" alt="" loading="lazy"></div>
+        <span class="goa-mini"><i></i>GOAlemanha</span>
+        <h3>Essencial</h3>
+        <p class="plano-note"><b>Indicado para:</b> processos mais simples ou pessoas que queiram fazer por conta própria e precisam de revisão ou orientação básica.</p>
+        <ul>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Reunião Inicial</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Checklist de documentos e orientação passo a passo.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Suporte no Whatsapp por 2 meses.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Revisão minuciosa do Processo.</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5519983535734?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Essencial." target="_blank" rel="noopener">Começar agora</a>
+      </article>
+      <article class="plano destaque">
+        <span class="plano-badge">Mais completo</span>
+        <div class="plano-img"><img src="assets/img/plano-completo.webp" alt="" loading="lazy"></div>
+        <span class="goa-mini"><i></i>GOAlemanha</span>
+        <h3>Completo</h3>
+        <p class="plano-note"><b>Indicado para:</b> pessoas que queiram acompanhamento total, disponibilidade de tempo, segurança máxima e apoio integral até chegada na Alemanha.</p>
+        <ul>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Inclui tudo do essencial</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Preenchimento dos formulários e documentos oficiais feito pelo Go Alemanha.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Suporte individual no Whatsapp por 6 meses (antes e durante a chegada na Alemanha)</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Acesso a grupos de brasileiros na Alemanha</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Acesso a curso online de alemão gratuito do básico ao avançado e materiais didáticos.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Reunião de preparação para a entrevista no consulado alemão.</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5519983535734?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Completo." target="_blank" rel="noopener">Começar agora</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= QUEM SOU EU ======================= -->
+<section class="sobre" id="sobre">
+  <div class="container sobre-grid">
+    <div class="sobre-visual">
+      <img src="assets/img/expert-sobre-natural.webp" alt="Laís, especialista da GO Alemanha" width="900" height="1107" loading="lazy">
+      <div class="signature"><strong>Laís</strong><span>Especialista em vistos · GO Alemanha</span></div>
+    </div>
+    <div class="sobre-text">
+      <span class="eyebrow">Quem sou eu</span>
+      <h2 class="title">Vamos juntos tornar o <em>sonho realidade!</em></h2>
+      <blockquote class="quote">“Viver na Alemanha transformou minha vida.”</blockquote>
+      <p>Eu sei exatamente o que você está sentindo agora. Aquela mistura de empolgação e incerteza, o sonho de viver na Alemanha parecendo tão real e, ao mesmo tempo, distante.</p>
+      <p>Me chamo <b>Laís</b>, e há alguns anos eu estava exatamente onde você está: tentando entender burocracias alemãs, me perguntando se realmente conseguiria tornar esse sonho realidade.</p>
+      <p>Mas eu fui. E posso te dizer: viver na Alemanha transformou minha vida. A qualidade de vida, as oportunidades, a sensação de estar exatamente onde eu deveria estar, valeram a pena.</p>
+      <p>E sabe o que descobri nessa jornada? Que esse desejo que você carrega não é apenas um sonho distante... é totalmente possível e está mais próximo do que você imagina.</p>
+      <p>Por isso a Assessoria GO Alemanha está aqui: para simplificar o que parece complicado e te ajudar a viver as mesmas experiências incríveis que eu vivo todos os dias por aqui.</p>
+      <p><b>Sua vida na Alemanha está esperando por você. Vamos juntos fazer isso acontecer?</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FAQ ======================= -->
+<section class="faq" id="faq">
+  <div class="container faq-grid">
+    <div class="faq-side">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="title">Ficou com alguma <em>dúvida?</em></h2>
+      <p class="lead">Confira a resposta para as perguntas frequentes ou entre em contato conosco:</p>
+      <div class="contacts">
+        <a class="contact wa" href="https://wa.me/5519983535734" target="_blank" rel="noopener">
+          <span class="c-ic"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+          <div><strong>Atendimento por WhatsApp</strong><span>Toque aqui para tirar suas dúvidas por mensagem.</span></div>
+          <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <!-- TODO: trocar pelo e-mail real -->
+        <a class="contact mail" href="mailto:contato@goalemanha.com">
+          <span class="c-ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <div><strong>Atendimento por e-mail</strong><span>Toque aqui para tirar suas dúvidas por e-mail.</span></div>
+          <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="acc">
+      <div class="acc-item open">
+        <button aria-expanded="true">Posso aplicar sozinho?<span class="acc-sign" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Sim! Mas muitos processos são negados por erros simples. A assessoria garante precisão e orientação para evitar riscos e fazer seu processo ser bem organizado e rápido.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <button aria-expanded="false">O serviço garante aprovação?<span class="acc-sign" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Nenhuma assessoria pode garantir aprovação do visto porque a decisão depende do consulado alemão. O que garantimos é um processo extremamente bem montado, organizado e claro, para maximizar suas chances o mais próximo possível do 100% de aprovação.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <button aria-expanded="false">Como funciona o pagamento?<span class="acc-sign" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Você escolhe o plano mais viável, realiza o pagamento via pix ou parcelado e imediatamente agendamos sua reunião inicial para dar início ao seu processo.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <button aria-expanded="false">Quanto tempo leva?<span class="acc-sign" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Depende do visto. Na reunião inicial você recebe um cronograma estimado.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <button aria-expanded="false">A assessoria é 100% online?<span class="acc-sign" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Sim, o Go Alemanha atende brasileiros em qualquer lugar do mundo e é flexível com a sua disponibilidade de tempo.</p></div></div>
+      </div>
+      <div class="acc-item">
+        <button aria-expanded="false">Quando terei acesso aos bônus que acompanham a assessoria?<span class="acc-sign" aria-hidden="true"></span></button>
+        <div class="acc-panel"><div><p>Você receberá acesso ao curso de alemão gratuito e acesso a comunidade de brasileiros na Alemanha em até 15 dias após a contratação do serviço.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CTA FINAL ======================= -->
+<section class="final">
+  <div class="container final-grid">
+    <div>
+      <h2>Com documentação organizada e apoio profissional, <em>é muito mais fácil!</em></h2>
+      <p>Entre em contato com a assessoria Go Alemanha e transforme esse sonho em realidade.</p>
+      <a class="btn" href="#planos">Quero solicitar meu visto alemão</a>
+    </div>
+    <div class="stamps" aria-hidden="true">
+      <div class="stamp-wrap stamp-1"><div class="stamp"><img src="assets/img/viagem-1.webp" alt="" loading="lazy" style="object-position:40% 50%"></div></div>
+      <div class="stamp-wrap stamp-2"><div class="stamp"><img src="assets/img/viagem-3.webp" alt="" loading="lazy" style="object-position:50% 40%"></div></div>
+      <svg class="seal" viewBox="0 0 100 100">
+        <defs><path id="sealArc" d="M18 50a32 32 0 0 1 64 0"/></defs>
+        <circle cx="50" cy="50" r="46" fill="#ece6d6" stroke="#3a3a3a" stroke-width="2"/>
+        <circle cx="50" cy="50" r="40" fill="none" stroke="#3a3a3a" stroke-width="1"/>
+        <text font-size="9" font-weight="700" fill="#3a3a3a" letter-spacing="1"><textPath href="#sealArc" startOffset="50%" text-anchor="middle">DEUTSCHLAND</textPath></text>
+        <rect x="9" y="44" width="82" height="7" fill="#000"/><rect x="9" y="51" width="82" height="7" fill="#dd0000"/><rect x="9" y="58" width="82" height="7" fill="#ffce00"/>
+        <text x="50" y="60" text-anchor="middle" font-size="15" font-weight="900" fill="#fff" stroke="#8a0d0d" stroke-width=".6" font-family="Inter,Arial,sans-serif" transform="rotate(-8 50 55)">APPROVED</text>
+        <text x="50" y="76" text-anchor="middle" font-size="7" font-weight="700" fill="#3a3a3a">29 JAN 2026</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <img src="assets/img/logo-goa.png" alt="GO Alemanha" width="206" height="70">
+      <nav aria-label="Rodapé">
+        <a href="#diferencial">Diferencial</a><a href="#vistos">Vistos</a><a href="#planos">Planos</a><a href="#depoimentos">Depoimentos</a><a href="#faq">Dúvidas</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="ano">2026</span> GO Alemanha — Todos os direitos reservados</span>
+      <span><a href="#">Termos de uso</a> &nbsp;·&nbsp; <a href="#">Política de privacidade</a></span>
+    </div>
+  </div>
+</footer>
+
+</div></div><!-- /#smooth-content /#smooth-wrapper -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+<script>
+(function(){
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  /* Botões: camada da bandeira */
+  document.querySelectorAll('.btn').forEach(function(b){
+    var label = document.createElement('span'); label.className = 'btn-label';
+    while (b.firstChild) label.appendChild(b.firstChild);
+    var flag = document.createElement('span'); flag.className = 'btn-flag'; flag.setAttribute('aria-hidden','true');
+    b.appendChild(flag); b.appendChild(label);
+  });
+
+  /* Acordeão */
+  document.querySelectorAll('.acc-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement, open = item.classList.contains('open');
+      document.querySelectorAll('.acc-item.open').forEach(function(i){ i.classList.remove('open'); i.querySelector('button').setAttribute('aria-expanded','false'); });
+      if(!open){ item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+      if (window.ScrollTrigger) setTimeout(function(){ ScrollTrigger.refresh(); }, 400);
+    });
+  });
+
+  /* Header ao rolar */
+  var topbar = document.getElementById('topbar');
+  function onScroll(){ topbar.classList.toggle('scrolled', window.scrollY > 40); }
+  window.addEventListener('scroll', onScroll, { passive:true }); onScroll();
+
+  if (!window.gsap || !window.ScrollTrigger) { document.documentElement.classList.add('no-gsap'); return; }
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* Scroll suave */
+  var smoother = null;
+  if (!reduce && window.ScrollSmoother) {
+    gsap.registerPlugin(ScrollSmoother);
+    smoother = ScrollSmoother.create({ wrapper:'#smooth-wrapper', content:'#smooth-content', smooth:1.1, smoothTouch:0, effects:false });
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href'); if (id.length < 2) return;
+      var t = document.querySelector(id); if (!t) return;
+      e.preventDefault();
+      var offset = id === '#topo' ? 0 : 70;
+      if (smoother) smoother.scrollTo(Math.max(0, smoother.offset(t, 'top top') - offset), true);
+      else window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - offset, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* Hover dos botões: bandeira da Alemanha */
+  document.querySelectorAll('.btn').forEach(function(b){
+    var flag = b.querySelector('.btn-flag');
+    var tl = gsap.timeline({ paused:true })
+      .fromTo(flag, { scaleX:0 }, { scaleX:1, duration:.45, ease:'power3.out', immediateRender:false }, 0)
+      .to(b, { y:-3, boxShadow:'0 14px 28px rgba(0,0,0,.3)', borderColor:'rgba(0,0,0,0)', duration:.3, ease:'power2.out' }, 0);
+    b.addEventListener('mouseenter', function(){ tl.timeScale(1).play(); });
+    b.addEventListener('mouseleave', function(){ tl.timeScale(1.6).reverse(); });
+    b.addEventListener('focus', function(){ tl.play(); });
+    b.addEventListener('blur', function(){ tl.reverse(); });
+  });
+
+  if (reduce) return;
+
+  /* Hover de cards */
+  function hover(sel, inV, outV, child){
+    document.querySelectorAll(sel).forEach(function(el){
+      var t = child ? el.querySelector(child) : el; if (!t) return;
+      el.addEventListener('mouseenter', function(){ gsap.to(t, Object.assign({ duration:.35, ease:'power2.out', overwrite:'auto' }, inV)); });
+      el.addEventListener('mouseleave', function(){ gsap.to(t, Object.assign({ duration:.45, ease:'power2.out', overwrite:'auto' }, outV)); });
+    });
+  }
+  if (canHover) {
+    hover('.visto', { y:-8 }, { y:0 });
+    hover('.visto', { scale:1.08, rotate:-3 }, { scale:1, rotate:0 }, '.visto-badge');
+    hover('.fac', { y:-6 }, { y:0 });
+    hover('.fac', { rotate:-8, scale:1.1 }, { rotate:0, scale:1 }, '.fac-icon');
+    hover('.fac', { color:'rgba(212,166,42,.22)', x:-6 }, { color:'rgba(255,255,255,.06)', x:0 }, '.fac-num');
+    hover('.bonus', { y:-6 }, { y:0 });
+    hover('.bonus', { scale:1.06 }, { scale:1 }, '.bonus-media img');
+    hover('.cmp', { y:-6 }, { y:0 });
+    hover('.depo', { y:-5, boxShadow:'0 16px 34px rgba(17,17,17,.10)' }, { y:0, boxShadow:'0 2px 8px rgba(17,17,17,.06)' });
+    hover('.plano', { y:-8 }, { y:0 });
+    hover('.plano', { scale:1.04 }, { scale:1 }, '.plano-img img');
+    hover('.contact', { y:-3, boxShadow:'0 12px 26px rgba(17,17,17,.10)' }, { y:0, boxShadow:'0 2px 8px rgba(17,17,17,.06)' });
+    hover('.contact', { scale:1.08, rotate:-6 }, { scale:1, rotate:0 }, '.c-ic');
+    hover('.stat', { scale:1.08 }, { scale:1 }, 'strong');
+    hover('.wa-float', { scale:1.08 }, { scale:1 });
+  }
+
+  /* Entrada do hero */
+  gsap.timeline({ defaults:{ ease:'power3.out' } })
+    .from('.hero-bg', { scale:1.08, duration:2.2, ease:'power2.out' }, 0)
+    .from('.topbar', { y:-30, autoAlpha:0, duration:.8 }, .1)
+    .from('.hero-tag', { y:20, autoAlpha:0, duration:.7 }, .2)
+    .from('.hero h1', { y:40, autoAlpha:0, duration:.9 }, .3)
+    .from('.hero-sub', { y:30, autoAlpha:0, duration:.8 }, .5)
+    .from('.hero-ctas > *', { y:20, autoAlpha:0, duration:.6, stagger:.1 }, .65)
+    .from('.hero-trust li', { y:14, autoAlpha:0, duration:.5, stagger:.08 }, .85)
+    .from('.stats', { y:60, autoAlpha:0, duration:1 }, .7)
+    .from('.wa-float', { scale:0, autoAlpha:0, duration:.6, ease:'back.out(2)' }, 1.2);
+
+  /* Parallax suave do fundo do hero */
+  gsap.to('.hero-bg', { yPercent:12, ease:'none', scrollTrigger:{ trigger:'.hero', start:'top top', end:'bottom top', scrub:true } });
+
+  /* Contadores */
+  document.querySelectorAll('.stat strong').forEach(function(el){
+    var m = el.textContent.match(/^(\D*)(\d+)(\D*)$/); if (!m) return;
+    var o = { v:0 }, end = +m[2];
+    el.textContent = m[1] + '0' + m[3];
+    gsap.to(o, { v:end, duration:1.6, ease:'power2.out', delay:1,
+      onUpdate:function(){ el.textContent = m[1] + Math.round(o.v) + m[3]; } });
+  });
+
+  /* Revelação ao rolar */
+  function reveal(sel, vars, onEnter){
+    var els = gsap.utils.toArray(sel); if (!els.length) return;
+    gsap.set(els, Object.assign({ autoAlpha:0 }, vars));
+    ScrollTrigger.batch(els, { start:'top 88%', once:true, onEnter: onEnter || function(batch){
+      gsap.to(batch, { autoAlpha:1, x:0, y:0, scale:1, rotate:0, duration:.9, ease:'power3.out', stagger:.1, overwrite:true }); } });
+  }
+  reveal('.section-head > *, .dif-content > .eyebrow, .dif-content > .title, .dif-content > .lead, .sobre-text > .eyebrow, .sobre-text > .title, .faq-side > *:not(.contacts)', { y:28 });
+  reveal('.dif-photo', { y:50 });
+  reveal('.polaroid', { scale:.8 }, function(b){ gsap.to(b, { autoAlpha:1, scale:1, duration:.9, ease:'back.out(1.6)', stagger:.15 }); });
+  reveal('.float-badge', { x:30 });
+  reveal('.checks li', { y:20 });
+  reveal('.diferencial .btn, .vistos-foot > *, .compare-cta', { y:20 });
+  reveal('.visto', { y:60 });
+  reveal('.fac', { y:40 });
+  reveal('.bonus', { y:50 });
+  reveal('.cmp.bad', { x:-60 });
+  reveal('.cmp.good', { x:60 });
+  reveal('.vs', { scale:0 });
+  reveal('.depo', { y:40 });
+  reveal('.plano', { y:70 });
+  reveal('.sobre-visual', { x:-60 });
+  reveal('.signature', { y:20 });
+  reveal('.quote, .sobre-text p', { y:20 });
+  reveal('.contact', { x:-30 });
+  reveal('.acc-item', { y:20 });
+  reveal('.final h2, .final p, .final .btn', { y:30 });
+  reveal('.stamp-wrap', { y:80 }, function(b){ gsap.to(b, { autoAlpha:1, y:0, duration:1, ease:'back.out(1.4)', stagger:.18 }); });
+  reveal('.seal', { scale:2.2 }, function(b){ gsap.to(b, { autoAlpha:1, scale:1, duration:.6, delay:.5, ease:'back.out(2)' }); });
+
+  window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
+})();
+</script>
+</body>
+</html>
